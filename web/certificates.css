@@ -1,0 +1,19 @@
+.cert-awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin:12px 0 20px}
+.cert-award{min-width:0}.cert-award-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0;color:var(--muted)}
+.cert-award-actions .btn{margin-left:auto}
+.cert-panel{margin:14px 0;padding:16px}.cert-panel h2{margin:0 0 8px;font-size:1.05rem}
+.cert-template-line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid rgba(135,148,174,.22)}
+.cert-template-line small{display:block;color:var(--muted);margin-top:4px}
+.cert-tile{--ink:#f2f7ff;--accent:#a9d8fa;--shade:#0b1c34;position:relative;overflow:hidden;isolation:isolate;min-width:0;box-sizing:border-box;padding:19px clamp(17px,3vw,32px);border:1px solid var(--accent);border-radius:12px;color:var(--ink);background:repeating-linear-gradient(130deg,transparent 0 12px,rgba(255,255,255,var(--cert-fade)) 12px 13px),radial-gradient(ellipse at 68% 0,rgba(156,197,245,.2),transparent 64%),var(--shade);box-shadow:0 6px 15px #0005;text-align:center}
+.cert-tile:before{content:'';position:absolute;inset:5px;border:1px solid currentColor;border-radius:8px;opacity:.22;pointer-events:none}
+.cert-theme-gold{--shade:#17130d;--accent:#f6cb77;--ink:#fff5df}
+.cert-theme-emerald{--shade:#092921;--accent:#90e0bb;--ink:#e7fff3}
+.cert-theme-platinum{--shade:#273143;--accent:#d4e4fa;--ink:#fcfdff}
+.cert-holo{position:absolute;z-index:-1;right:13%;top:24%;font-size:clamp(125px,25vw,208px);opacity:.11;transform:rotate(-15deg);color:var(--accent)}
+.cert-eyebrow,.cert-foot{display:flex;justify-content:space-between;gap:10px;color:var(--accent);letter-spacing:.08em;font-size:.66rem;font-weight:700}
+.cert-seal{width:47px;height:47px;margin:9px auto 4px;display:grid;place-items:center;border:1px solid var(--accent);border-radius:50%;color:var(--accent);font-size:20px;box-shadow:inset 0 0 0 3px var(--shade),inset 0 0 0 4px var(--accent)}
+.cert-subtitle{color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-size:.66rem;margin:10px 0 3px;overflow-wrap:anywhere}
+.cert-tile h3{margin:0 0 3px;font:700 clamp(1.13rem,2.4vw,2rem)/1.14 Georgia,serif;overflow-wrap:anywhere}
+.cert-holder{font-size:1.05rem;font-weight:650;overflow-wrap:anywhere}.cert-body{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 12px;font-size:.84rem;line-height:1.45}
+.cert-foot{padding-top:8px;border-top:1px solid currentColor;text-align:left;letter-spacing:normal}
+.cert-foot div span{display:block;color:var(--ink);margin-top:3px;overflow-wrap:anywhere}.cert-foot small{font-size:.58rem}.cert-tokens{margin:0}

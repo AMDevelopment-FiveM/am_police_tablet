@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="da">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Politi · MDT & Dispatch</title>
+ <link rel="stylesheet" href="assets/fontawesome.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="refinement.css"><link rel="stylesheet" href="career.css"><link rel="stylesheet" href="training.css"><link rel="stylesheet" href="certificates.css"><link rel="stylesheet" href="education.css">
+</head>
+<body>
+ <div id="notifications" aria-live="polite"></div>
+ <div id="radar" class="radar hidden"></div>
+ <div id="quick-dispatch" class="quick-dispatch hidden"></div>
+ <div id="camera-overlay" class="hidden"></div>
+ <main id="tablet" class="tablet hidden">
+  <div class="camera-dot"></div>
+  <div class="screen">
+   <div class="statusbar"><span><span id="clock">21:07</span> <small class="demo-badge" data-demo-badge hidden>DEMO · TESTDATA</small></span><span><i class="fa-solid fa-wifi"></i> <span>100%</span> <i class="fa-solid fa-battery-full"></i><button data-action="close" title="Luk tablet" aria-label="Luk tablet"><i class="fa-solid fa-xmark"></i></button></span></div>
+   <div id="workspace" class="workspace">
+    <div class="icon-rail" id="icon-rail"></div>
+    <aside class="sidebar">
+     <div class="brand"><i class="fa-solid fa-shield-halved"></i><div><strong id="brand">POLITI</strong><small>Rigspolitiet</small></div></div>
+     <div class="side-search"><i class="fa-solid fa-magnifying-glass"></i><input id="side-search" placeholder="Find side…"><kbd>/</kbd></div>
+     <nav id="navigation"></nav>
+     <div class="sidebar-bottom"><small>GEMTE SIDER</small><div id="saved-pages"></div><button data-action="pinTab"><i class="fa-solid fa-plus"></i><span>Gem denne side</span></button><button class="sidebar-profile" data-module="settings"><span id="side-avatar" class="mini-avatar">EM</span><span id="side-name">Betjent</span></button></div>
+    </aside>
+    <section class="main">
+     <header class="topbar"><div class="breadcrumb" id="breadcrumb"></div><div class="global-search"><i class="fa-solid fa-magnifying-glass"></i><input id="global-search" placeholder="Søg…" autocomplete="off"><kbd>↵</kbd></div><button class="notification-button" data-action="schoolPortal" title="Politiskole" aria-label="Politiskole"><i class="fa-solid fa-graduation-cap"></i></button><button class="notification-button" data-action="notifications" title="Aktive hændelser"><i class="fa-solid fa-bell"></i><b id="alert-count">0</b></button><button class="profile" data-module="settings"><span class="avatar" id="avatar">EM</span><span><strong id="officer-name">Betjent</strong><small><span class="dot"></span> <span id="officer-rank">På vagt</span></small></span><i class="fa-solid fa-chevron-down"></i></button></header>
+     <div class="tabs-row"><div id="tabs" role="tablist"></div><button class="new-tab" data-action="newTab" title="Åbn ny fane" aria-label="Åbn ny fane"><i class="fa-solid fa-plus"></i></button><button class="tab-overview" data-action="tabOverview" title="Faneoverblik"><i class="fa-solid fa-clone"></i><span id="tab-count">1</span></button></div>
+     <div id="page" class="page"></div>
+     <footer class="workspace-footer"><span><span class="dot"></span> <span id="connection-label">Forbundet til vagtcentral</span></span><span id="footer-framework"></span></footer>
+    </section>
+   </div>
+   <div id="school-dock"><section id="school-portal" class="school-portal hidden" aria-label="Politiskolen"></section></div>
+   <div class="home-indicator"></div>
+  </div>
+ </main>
+ <div id="modal-root"></div>
+ <script src="map.js"></script><script src="demo.js"></script><script src="app.js"></script><script src="career.js"></script><script src="training.js"></script><script src="certificates.js"></script><script src="education.js"></script><script src="school.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+.career-intro{padding:18px;border:1px solid #2e4460;border-radius:12px;background:linear-gradient(115deg,#182c4a,#101a2b 75%);color:#eaf3ff}
+.career-intro small{color:#90b3ec;letter-spacing:1.6px;font-weight:700}
+.career-intro h1,.career-block h2{margin:6px 0 10px}.career-intro p{margin:6px 0 12px}
+.career-block{padding:16px;margin:12px 0}.career-block>.btn,.career-block .form-grid{margin-top:10px}
+.career-row{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid #64748b55;padding:10px 0}
+.career-row small{display:block;color:#9eb7d8;margin-top:3px}
+.career-copy{white-space:pre-wrap;overflow-wrap:anywhere}
+.career-picks{display:flex;flex-wrap:wrap;gap:8px 14px;padding:12px;border:1px solid #64748b77;border-radius:8px}
+.career-picks label,.career-question label{display:flex;flex-direction:row;align-items:center;gap:7px}
+.career-picks input[type=checkbox],.career-question input[type=checkbox],.career-block input[type=checkbox]{width:auto;margin:0}
+.career-question{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:8px 0}
+.career-role-list{margin:10px 0;display:flex;flex-wrap:wrap;gap:5px}

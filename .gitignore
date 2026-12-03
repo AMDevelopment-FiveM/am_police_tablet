@@ -1,0 +1,10 @@
+.env
+.env.*
+server.cfg
+*.log
+*.zip
+*.sql.gz
+*.dump
+backups/
+web/assets/map.webp
+web/assets/satellite.webp

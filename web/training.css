@@ -1,0 +1,19 @@
+.training-board{display:grid;gap:14px;max-width:980px;margin:0 auto}
+.training-header,.training-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.training-header h2,.training-card h3{margin:0;color:inherit}
+.training-header p{margin:4px 0}
+.training-kicker{font-size:.74rem;letter-spacing:.13em;color:#91b5e3;font-weight:700}
+.training-toolbar{padding-top:2px}
+.training-list{display:grid;gap:10px}
+.training-card{padding:16px}
+.training-card time{display:block;color:#a6c5e8;margin-top:3px}
+.training-badges,.training-meta{display:flex;gap:8px;flex-wrap:wrap}
+.training-meta{margin-top:11px;color:#a7bad1;font-size:.88rem}
+.training-meta>span{display:inline-flex;align-items:center;gap:6px;max-width:100%;overflow-wrap:anywhere}
+.training-details{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 0}
+.training-actions,.training-planner form{margin-top:12px}
+.training-planner small{display:block;margin-top:4px;color:#a7bad1}
+.training-empty{display:grid;gap:6px;padding:24px;text-align:center;border:1px dashed #35475b;border-radius:12px;color:#b8cce4}
+.training-empty i{font-size:1.55rem}
+.training-empty p{margin:0}
+.training-error{margin:0;color:#ffafaa}
